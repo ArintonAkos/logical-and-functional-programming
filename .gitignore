@@ -1,0 +1,4 @@
+*.pl~
+.idea
+movies.pl
+*.pl#
